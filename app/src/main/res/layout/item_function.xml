@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:paddingVertical="@dimen/_12sdp">
+
+    <FrameLayout
+        android:id="@+id/itemContainer"
+        android:layout_width="84dp"
+        android:layout_height="82dp"
+        android:clickable="true"
+        android:clipToOutline="true"
+        android:focusable="true"
+        android:foreground="@drawable/ripple_white_12corner"
+        android:background="@drawable/bg_item_border"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/itemIcon"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_text"
+              />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/itemTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_16sdp"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:layout_marginTop="-10dp"
+        android:elevation="12dp"
+
+        android:text="Label"
+        android:paddingHorizontal="@dimen/_6sdp"
+        android:background="@drawable/bg_border_4"
+        android:fontFamily="@font/itim_regular"
+        android:textColor="@color/bg_color"
+        android:textSize="@dimen/_10sdp" />
+</LinearLayout>
